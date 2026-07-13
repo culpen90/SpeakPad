@@ -26,10 +26,8 @@ targets:
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         CODE_SIGN_ENTITLEMENTS: Configuration/SpeakPad.entitlements
         ENABLE_APP_SANDBOX: YES
-        GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: SpeakPad
-        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
-        INFOPLIST_KEY_NSHumanReadableCopyright: Copyright © 2026 culpen90. All rights reserved.
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Configuration/Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.culpen90.SpeakPad
         PRODUCT_NAME: SpeakPad
 

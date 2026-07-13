@@ -19,6 +19,7 @@ final class SystemSpeechEngine: NSObject, SpeechEngine, AVSpeechSynthesizerDeleg
     @discardableResult
     func startSpeaking(
         _ text: String,
+        configuration: SpeechConfiguration,
         eventHandler: @escaping SpeechEventHandler
     ) -> Bool {
         guard text.contains(where: { !$0.isWhitespace }) else {
@@ -30,7 +31,13 @@ final class SystemSpeechEngine: NSObject, SpeechEngine, AVSpeechSynthesizerDeleg
         }
 
         let utterance = AVSpeechUtterance(string: text)
-        utterance.prefersAssistiveTechnologySettings = true
+        utterance.prefersAssistiveTechnologySettings = configuration == .default
+        if let voiceIdentifier = configuration.voiceIdentifier {
+            utterance.voice = AVSpeechSynthesisVoice(identifier: voiceIdentifier)
+        }
+        utterance.rate = configuration.rate
+        utterance.pitchMultiplier = configuration.pitch
+        utterance.volume = configuration.volume
         session = Session(
             utteranceID: ObjectIdentifier(utterance),
             eventHandler: eventHandler
