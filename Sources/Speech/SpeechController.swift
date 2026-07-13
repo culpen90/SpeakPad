@@ -14,7 +14,10 @@ final class SpeechController {
         self.engine = engine ?? SystemSpeechEngine()
     }
 
-    func read(_ text: String) {
+    func read(
+        _ text: String,
+        configuration: SpeechConfiguration = .default
+    ) {
         guard text.contains(where: { !$0.isWhitespace }) else {
             return
         }
@@ -25,7 +28,10 @@ final class SpeechController {
         errorMessage = nil
         playbackState = .speaking
 
-        let didStart = engine.startSpeaking(text) { [weak self] event in
+        let didStart = engine.startSpeaking(
+            text,
+            configuration: configuration
+        ) { [weak self] event in
             self?.handle(event, generation: currentGeneration)
         }
 

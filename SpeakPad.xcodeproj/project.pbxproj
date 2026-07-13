@@ -11,12 +11,21 @@
 		0BFBE3E298972929428153E5 /* SpeechControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A133A7A231FB1481551393E0 /* SpeechControllerTests.swift */; };
 		0FC57DAFAEF69295D218D6E5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C880D6BD1495CB2BF42A152A /* Assets.xcassets */; };
 		114A596F3B4081AE2C73EC60 /* TextStatisticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873E9029459F13F7C71CFB13 /* TextStatisticsTests.swift */; };
+		2D289334CA36B9C467FB35FD /* ExternalSpeechURLHandlerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E36C66C62639D3C2D8E6CBF /* ExternalSpeechURLHandlerTests.swift */; };
 		328F94C0BF5B95D4FA2667D4 /* EditorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F400038A57BCD41287DDD8 /* EditorModel.swift */; };
 		451D8DC02BFEFA8B686BB0F4 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA55C5280ADFCFD7ABBE1E1D /* EditorView.swift */; };
+		509973F3E4EAC32804CF179A /* ExternalSpeechRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1D58B972B1A1683C9D8A34B /* ExternalSpeechRouter.swift */; };
+		74AF72FAC1489811A58E3288 /* SpeakPadAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 979E2AF84C1187F8A240153A /* SpeakPadAppIntents.swift */; };
+		7DA4D295DBE16F6C48DD2DFC /* SpeakPadServicesProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 802A4BA9BAEC06A5CEE71E50 /* SpeakPadServicesProviderTests.swift */; };
+		9AAE4CA73BE44EA0AE02B279 /* ExternalSpeechRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB782FB59BD3F59C58AE22DA /* ExternalSpeechRequest.swift */; };
 		A366B26BAA5B79A8C25EC3E9 /* SpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5A5346B8A4F08C2320B9922 /* SpeechEngine.swift */; };
 		A8E260AC2B732251128B507B /* SpeakPadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E37464608B242F06118214A0 /* SpeakPadApp.swift */; };
+		B5C2CB5659B64B5E2F1A7C37 /* SpeakPadServicesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA297FD3DF8E682216FD441B /* SpeakPadServicesProvider.swift */; };
+		B752303BBA1C4713609F1F05 /* ExternalSpeechRouterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B4C489099CC7256397F1468 /* ExternalSpeechRouterTests.swift */; };
+		BCE73FFAD69D888724ECF104 /* ExternalSpeechURLParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 613C9C2B3BC7E1315AC70D9B /* ExternalSpeechURLParserTests.swift */; };
 		C1827984D2FD7D11483164E6 /* TextStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F77F2B6E48B5AF98CC202646 /* TextStatistics.swift */; };
 		C6DCA47042D2103EFD89069E /* EditorModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D88116D7629F3CEA8EBDB73 /* EditorModelTests.swift */; };
+		C89577C83DF45C9E1C146BC9 /* ExternalSpeechURL.swift in Sources */ = {isa = PBXBuildFile; fileRef = D36D3DA7161682A8F7B369D8 /* ExternalSpeechURL.swift */; };
 		F4079DA19B2BD2FD2D697C49 /* SystemSpeechEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DB12C660C9A862A682866DA /* SystemSpeechEngine.swift */; };
 		FC838C07A89CCD1F3E15C84F /* SpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89898435950325B7713C6805 /* SpeechController.swift */; };
 /* End PBXBuildFile section */
@@ -34,14 +43,23 @@
 /* Begin PBXFileReference section */
 		1DB12C660C9A862A682866DA /* SystemSpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemSpeechEngine.swift; sourceTree = "<group>"; };
 		2C46CF28AF7CFE36290B944B /* SpeakPadTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpeakPadTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B4C489099CC7256397F1468 /* ExternalSpeechRouterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechRouterTests.swift; sourceTree = "<group>"; };
 		3D88116D7629F3CEA8EBDB73 /* EditorModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorModelTests.swift; sourceTree = "<group>"; };
+		613C9C2B3BC7E1315AC70D9B /* ExternalSpeechURLParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechURLParserTests.swift; sourceTree = "<group>"; };
+		802A4BA9BAEC06A5CEE71E50 /* SpeakPadServicesProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakPadServicesProviderTests.swift; sourceTree = "<group>"; };
 		873E9029459F13F7C71CFB13 /* TextStatisticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextStatisticsTests.swift; sourceTree = "<group>"; };
 		89898435950325B7713C6805 /* SpeechController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechController.swift; sourceTree = "<group>"; };
 		8F26339260BB0A0F34E25BF3 /* FakeSpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FakeSpeechEngine.swift; sourceTree = "<group>"; };
+		979E2AF84C1187F8A240153A /* SpeakPadAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakPadAppIntents.swift; sourceTree = "<group>"; };
+		9E36C66C62639D3C2D8E6CBF /* ExternalSpeechURLHandlerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechURLHandlerTests.swift; sourceTree = "<group>"; };
 		A133A7A231FB1481551393E0 /* SpeechControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechControllerTests.swift; sourceTree = "<group>"; };
+		A1D58B972B1A1683C9D8A34B /* ExternalSpeechRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechRouter.swift; sourceTree = "<group>"; };
 		AA0664FE1C50FA86562239D7 /* SpeakPad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpeakPad.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA297FD3DF8E682216FD441B /* SpeakPadServicesProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakPadServicesProvider.swift; sourceTree = "<group>"; };
 		BA55C5280ADFCFD7ABBE1E1D /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		BB782FB59BD3F59C58AE22DA /* ExternalSpeechRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechRequest.swift; sourceTree = "<group>"; };
 		C880D6BD1495CB2BF42A152A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D36D3DA7161682A8F7B369D8 /* ExternalSpeechURL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExternalSpeechURL.swift; sourceTree = "<group>"; };
 		E37464608B242F06118214A0 /* SpeakPadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakPadApp.swift; sourceTree = "<group>"; };
 		E5A5346B8A4F08C2320B9922 /* SpeechEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechEngine.swift; sourceTree = "<group>"; };
 		F5F400038A57BCD41287DDD8 /* EditorModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorModel.swift; sourceTree = "<group>"; };
@@ -55,6 +73,7 @@
 				3D88116D7629F3CEA8EBDB73 /* EditorModelTests.swift */,
 				A133A7A231FB1481551393E0 /* SpeechControllerTests.swift */,
 				873E9029459F13F7C71CFB13 /* TextStatisticsTests.swift */,
+				571EAFA22994F1A3F890664E /* Integrations */,
 				814A9FA1C1062F3C8C8F1441 /* TestDoubles */,
 			);
 			path = Tests;
@@ -86,6 +105,17 @@
 				E37464608B242F06118214A0 /* SpeakPadApp.swift */,
 			);
 			path = App;
+			sourceTree = "<group>";
+		};
+		571EAFA22994F1A3F890664E /* Integrations */ = {
+			isa = PBXGroup;
+			children = (
+				3B4C489099CC7256397F1468 /* ExternalSpeechRouterTests.swift */,
+				9E36C66C62639D3C2D8E6CBF /* ExternalSpeechURLHandlerTests.swift */,
+				613C9C2B3BC7E1315AC70D9B /* ExternalSpeechURLParserTests.swift */,
+				802A4BA9BAEC06A5CEE71E50 /* SpeakPadServicesProviderTests.swift */,
+			);
+			path = Integrations;
 			sourceTree = "<group>";
 		};
 		5F062C7A813ADCF5ECCF35A6 = {
@@ -120,6 +150,7 @@
 			children = (
 				570CCAA45C7A6D29AFA41B5E /* App */,
 				0FF61D466784374F91B66714 /* Editor */,
+				FE9F211F5CC638DA7D9CB76D /* Integrations */,
 				546AF2D6D691CA0EDAD78350 /* Speech */,
 			);
 			path = Sources;
@@ -131,6 +162,18 @@
 				C880D6BD1495CB2BF42A152A /* Assets.xcassets */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		FE9F211F5CC638DA7D9CB76D /* Integrations */ = {
+			isa = PBXGroup;
+			children = (
+				BB782FB59BD3F59C58AE22DA /* ExternalSpeechRequest.swift */,
+				A1D58B972B1A1683C9D8A34B /* ExternalSpeechRouter.swift */,
+				D36D3DA7161682A8F7B369D8 /* ExternalSpeechURL.swift */,
+				979E2AF84C1187F8A240153A /* SpeakPadAppIntents.swift */,
+				AA297FD3DF8E682216FD441B /* SpeakPadServicesProvider.swift */,
+			);
+			path = Integrations;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -221,7 +264,12 @@
 			files = (
 				328F94C0BF5B95D4FA2667D4 /* EditorModel.swift in Sources */,
 				451D8DC02BFEFA8B686BB0F4 /* EditorView.swift in Sources */,
+				9AAE4CA73BE44EA0AE02B279 /* ExternalSpeechRequest.swift in Sources */,
+				509973F3E4EAC32804CF179A /* ExternalSpeechRouter.swift in Sources */,
+				C89577C83DF45C9E1C146BC9 /* ExternalSpeechURL.swift in Sources */,
 				A8E260AC2B732251128B507B /* SpeakPadApp.swift in Sources */,
+				74AF72FAC1489811A58E3288 /* SpeakPadAppIntents.swift in Sources */,
+				B5C2CB5659B64B5E2F1A7C37 /* SpeakPadServicesProvider.swift in Sources */,
 				FC838C07A89CCD1F3E15C84F /* SpeechController.swift in Sources */,
 				A366B26BAA5B79A8C25EC3E9 /* SpeechEngine.swift in Sources */,
 				F4079DA19B2BD2FD2D697C49 /* SystemSpeechEngine.swift in Sources */,
@@ -234,7 +282,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				C6DCA47042D2103EFD89069E /* EditorModelTests.swift in Sources */,
+				B752303BBA1C4713609F1F05 /* ExternalSpeechRouterTests.swift in Sources */,
+				2D289334CA36B9C467FB35FD /* ExternalSpeechURLHandlerTests.swift in Sources */,
+				BCE73FFAD69D888724ECF104 /* ExternalSpeechURLParserTests.swift in Sources */,
 				03E0AA03FFA11ED1186476C0 /* FakeSpeechEngine.swift in Sources */,
+				7DA4D295DBE16F6C48DD2DFC /* SpeakPadServicesProviderTests.swift in Sources */,
 				0BFBE3E298972929428153E5 /* SpeechControllerTests.swift in Sources */,
 				114A596F3B4081AE2C73EC60 /* TextStatisticsTests.swift in Sources */,
 			);
@@ -276,10 +328,8 @@
 				CODE_SIGN_ENTITLEMENTS = Configuration/SpeakPad.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = SpeakPad;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 culpen90. All rights reserved.";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Configuration/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -374,10 +424,8 @@
 				CODE_SIGN_ENTITLEMENTS = Configuration/SpeakPad.entitlements;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_APP_SANDBOX = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = SpeakPad;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 culpen90. All rights reserved.";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Configuration/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
